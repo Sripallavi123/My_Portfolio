@@ -6,10 +6,36 @@
       "use": "@vercel/static"
     }
   ],
-  "routes": [
+  "rewrites": [
     {
-      "src": "/(.*)",
-      "dest": "/index.html"
+      "source": "/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/api/contact",
+      "destination": "/api/contact.js"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/linkedin",
+      "destination": "https://www.linkedin.com/in/sri-pallavi-",
+      "permanent": true
+    },
+    {
+      "source": "/github",
+      "destination": "https://github.com/Sripallavi123",
+      "permanent": true
+    },
+    {
+      "source": "/weather-app",
+      "destination": "https://github.com/Sripallavi123/WeatherApp.git",
+      "permanent": true
+    },
+    {
+      "source": "/portfolio-generator",
+      "destination": "https://github.com/Sripallavi123/dynamicportfoliogenerator.git",
+      "permanent": true
     }
   ],
   "headers": [
@@ -53,33 +79,5 @@
   },
   "github": {
     "silent": true
-  },
-  "redirects": [
-    {
-      "source": "/linkedin",
-      "destination": "https://www.linkedin.com/in/sri-pallavi-",
-      "permanent": true
-    },
-    {
-      "source": "/github",
-      "destination": "https://github.com/Sripallavi123",
-      "permanent": true
-    },
-    {
-      "source": "/weather-app",
-      "destination": "https://github.com/Sripallavi123/WeatherApp.git",
-      "permanent": true
-    },
-    {
-      "source": "/portfolio-generator",
-      "destination": "https://github.com/Sripallavi123/dynamicportfoliogenerator.git",
-      "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/api/contact",
-      "destination": "/api/contact.js"
-    }
-  ]
+  }
 }
